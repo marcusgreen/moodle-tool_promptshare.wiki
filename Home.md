@@ -1,8 +1,8 @@
-###Welcome to the moodle-tool_promptshare wiki!
+### Welcome to the moodle-tool_promptshare wiki!
 
 Creating good prompts for Large Language Models is a specific skill. This plugin is designed to make it easy to share prompts within Moodle.
 
-##Roadmap
+## Roadmap
 
 * Decide the scope
 * Confirm the levels of sharing e.g. Site, Course Category, Course
